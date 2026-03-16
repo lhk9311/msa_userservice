@@ -2,8 +2,8 @@ pipeline {
     agent any
 
     environment {
-        DOCKER_IMAGE = "tjdudgkr0959/msa_userservice"
-        SERVER_IP = "43.203.221.254"
+        DOCKER_IMAGE = "leehk9311/msa_userservice"
+        SERVER_IP = "54.180.96.153"
         CONTAINER_NAME = "msa_userservice"
     }
 
